@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.sdf": "xml",
+        "simula.h": "c",
+        "math.h": "c"
+    }
+}
